@@ -36,9 +36,12 @@ app.use(express.urlencoded({ extended: false }));
 //CORS Middleware for Frontend
 //Origin will be changed as per requirements of live deployment
 //app.use(cors());  //This will accept request from any URL 
-app.use(cors({
+/*app.use(cors({
   //We need to configure which HTTP request from which URL can be accepted
   origin:["http://localhost:3000", "https://mern-task-app.onrender.com"]    //Note, the last URL is from Render after hosting. Adjust it according to other sites.
+}));*/
+app.use(cors({
+  origin:["http://localhost:3000", "https://mern-task-app-frontend.netlify.app/"]    //This URL was taken by frontend render.
 }));
 
 //Use the custom built middleware located in "./routes/taskRoute"
