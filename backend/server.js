@@ -33,12 +33,12 @@ app.use(express.json());
 // extended: false means simple key-value parsing
 app.use(express.urlencoded({ extended: false }));
 
-//CORS Middleware
+//CORS Middleware for Frontend
 //Origin will be changed as per requirements of live deployment
 //app.use(cors());  //This will accept request from any URL 
 app.use(cors({
   //We need to configure which HTTP request from which URL can be accepted
-  origin:["http://localhost:3000", "https://mern-task-app.onrender.com"]
+  origin:["http://localhost:3000", "https://mern-task-app.onrender.com"]    //Note, the last URL is from Render after hosting. Adjust it according to other sites.
 }));
 
 //Use the custom built middleware located in "./routes/taskRoute"
