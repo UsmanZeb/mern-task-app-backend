@@ -51,7 +51,7 @@ app.get("/", (req, res) => {
   res.send("Home Page for Express");
 });
 
-//*************************Port Number*******************************
+//*************************Port Number******************************
 // Define the port number
 // Uses PORT from .env if available, otherwise defaults to 5000
 const PORT = process.env.PORT || 5000;
