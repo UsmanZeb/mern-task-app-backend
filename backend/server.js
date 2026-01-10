@@ -41,7 +41,7 @@ app.use(express.urlencoded({ extended: false }));
   origin:["http://localhost:3000", "https://mern-task-app.onrender.com"]    //Note, the last URL is from Render after hosting. Adjust it according to other sites.
 }));*/
 app.use(cors({
-  origin:["http://localhost:3000", "https://mern-task-app-frontend.netlify.app/"]    //This URL was taken by frontend render.
+  origin:["http://localhost:3000", "https://mern-task-app-frontend.netlify.app"]    //This URL was taken by frontend netlify.
 }));
 
 //Use the custom built middleware located in "./routes/taskRoute"
